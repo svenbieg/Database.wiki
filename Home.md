@@ -9,7 +9,7 @@ for <a href="https://onfi.org/files/onfi_2_2-gold.pdf">ONFI</a>-devices, providi
 </p>
 <br />
 
-<img src="https://github.com/user-attachments/assets/4386898c-e6ad-4855-8145-e4f87fe45fb2" width="1000" /><br />
+<img src="https://github.com/user-attachments/assets/e24f870d-a93b-4ea3-a34d-1c771bb7949b" width="1000" /><br />
 <br />
 
 <p>
