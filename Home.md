@@ -14,7 +14,7 @@ for <a href="https://onfi.org/files/onfi_2_2-gold.pdf">ONFI</a>-devices, providi
 
 <h2>Roadmap</h2>
 
-* Implementing a node that can be nested in a block
-* Node-based Cluster implementation
+* Implementing a node that can be nested
+* Node-based Cluster-implementation
 * Allocation and deallocation in constant low time
 * Directory and file emulation
