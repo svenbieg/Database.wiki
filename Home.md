@@ -34,7 +34,7 @@ If a write-error occurs, the valid content of the bad block is copied over.
 <h2>Header</h2>
 
 <p>
-The header is a node itself, stored twice at the beginning.
+The header is a node itself, stored twice in the first two blocks.
 </p>
 
 <img src="https://github.com/user-attachments/assets/6c8c7a22-2872-47f4-9ab7-6250efa48950" width="400" /><br />
