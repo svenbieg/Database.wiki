@@ -8,9 +8,18 @@ for <a href="https://onfi.org/files/onfi_2_2-gold.pdf">ONFI</a>-devices, providi
 <img src="https://github.com/user-attachments/assets/4386898c-e6ad-4855-8145-e4f87fe45fb2" width="1000" /><br />
 <br />
 
-<h2>Features</h2>
+<h2>Wear-Leveling</h2>
 
-* Wear-leveling to enhance storage life-time
+<p>
+The first 64 blocks on the device are reserved for wear-leveling.
+</p>
+
+<img src="https://github.com/user-attachments/assets/8dac05e0-ed3b-4491-904d-f7a22c617adc" width="300" /><br />
+
+<p>
+When an erase-operation fails, the bad block is added to the list and redirected.<br />
+If a write-error occurs, the content of the bad block is copied over.
+</p>
 
 <h2>Roadmap</h2>
 
