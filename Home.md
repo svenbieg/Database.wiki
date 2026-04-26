@@ -4,6 +4,7 @@
 This is a <a href="https://github.com/svenbieg/Clusters">Cluster</a>-based storage solution
 for <a href="https://onfi.org/files/onfi_2_2-gold.pdf">ONFI</a>-devices, providing an XML-like interface.<br />
 </p>
+<br />
 
 <img src="https://github.com/user-attachments/assets/4386898c-e6ad-4855-8145-e4f87fe45fb2" width="1000" /><br />
 <br />
@@ -20,6 +21,19 @@ The first 64 blocks on the device are reserved for wear-leveling.
 When an erase-operation fails, the bad block is added to the list and redirected.<br />
 If a write-error occurs, the content of the bad block is copied over.
 </p>
+<br />
+
+<h2>Header</h2>
+
+<p>
+The header is a node itself, stored twice at the beginning.
+</p>
+
+<img src="https://github.com/user-attachments/assets/6c8c7a22-2872-47f4-9ab7-6250efa48950" width="400" /><br />
+
+> [!NOTE]
+> It is the only data-structure stored twice, the database itself is protected with updates.
+<br />
 
 <h2>Roadmap</h2>
 
@@ -27,3 +41,5 @@ If a write-error occurs, the content of the bad block is copied over.
 * Node-based Cluster-implementation
 * Allocation and deallocation in constant low time
 * Directory and file emulation
+
+<br />
