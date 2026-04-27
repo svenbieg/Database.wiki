@@ -20,7 +20,7 @@ The structure is basically the same like the <a href="https://github.com/svenbie
 <h2>Wear-Leveling</h2>
 
 <p>
-The first 64 blocks on the device are reserved for wear-leveling.
+The first blocks on the device are reserved for wear-leveling.
 </p>
 
 <img src="https://github.com/user-attachments/assets/8dac05e0-ed3b-4491-904d-f7a22c617adc" width="300" /><br />
