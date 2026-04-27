@@ -13,7 +13,7 @@ for <a href="https://onfi.org/files/onfi_2_2-gold.pdf">ONFI</a>-devices, providi
 <br />
 
 <p>
-The basic structure is the same like my <a href="https://github.com/svenbieg/Heap">Heap</a>, transported to flash-memory.
+The structure is basically the same like the <a href="https://github.com/svenbieg/Heap">Heap</a>, transported to flash-memory.
 </p>
 <br />
 
