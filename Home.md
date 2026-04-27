@@ -4,7 +4,7 @@
 > Under construction.
 
 <p>
-The database is the nin-volatile memory of the application.<br />
+The database is the non-volatile memory of the application.<br />
 </p>
 <br />
 
