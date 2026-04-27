@@ -40,7 +40,7 @@ The header is a node itself, stored twice in the first two blocks.
 <img src="https://github.com/user-attachments/assets/6c8c7a22-2872-47f4-9ab7-6250efa48950" width="400" /><br />
 
 > [!NOTE]
-> It is the only data-structure stored twice, the database itself is protected with updates.
+> It is the only data-structure stored twice, the database is protected with updates.
 <br />
 
 <h2>Roadmap</h2>
