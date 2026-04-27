@@ -4,8 +4,7 @@
 > Under construction.
 
 <p>
-This is a <a href="https://github.com/svenbieg/Clusters">Cluster</a>-based storage solution
-for <a href="https://onfi.org/files/onfi_2_2-gold.pdf">ONFI</a>-devices, providing an XML-like interface.<br />
+The database is the nin-volatile memory of the application.<br />
 </p>
 <br />
 
