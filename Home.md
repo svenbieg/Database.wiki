@@ -50,7 +50,7 @@ public:
 ```
 <p>
 You can activate <a href="https://github.com/svenbieg/Database/wiki/Storage#reliable-volume">wear-leveling</a>
-and <a href="https://github.com/svenbieg/Database/wiki/Storage#reversed-volume">reversal</a> when needed.
+and <a href="https://github.com/svenbieg/Database/wiki/Storage#reversed-volume">reversal</a> on it when needed.
 </p>
 <br />
 
