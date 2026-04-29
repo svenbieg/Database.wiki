@@ -21,7 +21,7 @@ If a write-error occurs, the valid content of the bad block is copied over.
 <h2>Reversed Volume</h2>
 
 <p>
-On embedded OTA devices the database can be stored backwards from right to left.<br />
+On embedded OTA devices the database can be stored backwards.<br />
 When You change the partition size of the application, user-data is still valid.
 </p>
 
