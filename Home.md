@@ -56,7 +56,7 @@ and <a href="https://github.com/svenbieg/Database/wiki/Storage#reversed-volume">
 
 <h2>Roadmap</h2>
 
-* Implementing a node that can be nested
+* Implementing a nestable node
 * Node-based Cluster-implementation
 * Allocation and deallocation in constant low time
 * Directory and file emulation
