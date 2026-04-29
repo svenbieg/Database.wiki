@@ -16,20 +16,6 @@ The structure is basically the same like the <a href="https://github.com/svenbie
 </p>
 <br />
 
-<h2>Wear-Leveling</h2>
-
-<p>
-The first blocks on the device are reserved for wear-leveling.
-</p>
-
-<img src="https://github.com/user-attachments/assets/8dac05e0-ed3b-4491-904d-f7a22c617adc" width="300" /><br />
-
-<p>
-When an erase-operation fails, the bad block is added to the list and redirected.<br />
-If a write-error occurs, the valid content of the bad block is copied over.
-</p>
-<br />
-
 <h2>Header</h2>
 
 <p>
