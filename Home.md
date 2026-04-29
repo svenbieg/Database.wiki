@@ -16,18 +16,6 @@ The structure is basically the same like the <a href="https://github.com/svenbie
 </p>
 <br />
 
-<h2>Header</h2>
-
-<p>
-The header is a node itself, stored twice in the first two blocks.
-</p>
-
-<img src="https://github.com/user-attachments/assets/6c8c7a22-2872-47f4-9ab7-6250efa48950" width="400" /><br />
-
-> [!NOTE]
-> It is the only data-structure stored twice, the database is protected with updates.
-<br />
-
 <h2>Creation</h2>
 
 <p>
@@ -52,6 +40,18 @@ public:
 You can activate <a href="https://github.com/svenbieg/Database/wiki/Storage#reliable-volume">wear-leveling</a>
 and <a href="https://github.com/svenbieg/Database/wiki/Storage#reversed-volume">reversal</a> on it when needed.
 </p>
+<br />
+
+<h2>Header</h2>
+
+<p>
+The header is a node itself, stored twice in the first two blocks.
+</p>
+
+<img src="https://github.com/user-attachments/assets/6c8c7a22-2872-47f4-9ab7-6250efa48950" width="400" /><br />
+
+> [!NOTE]
+> It is the only data-structure stored twice, the database is protected with updates.
 <br />
 
 <h2>Roadmap</h2>
