@@ -57,7 +57,7 @@ The header is a node itself, stored twice in the first two blocks.
 <h2>Roadmap</h2>
 
 * Implementing a nestable node
-* Node-based Cluster-implementation
+* Block-based Cluster-implementation
 * Allocation and deallocation in constant low time
 * Directory and file emulation
 
