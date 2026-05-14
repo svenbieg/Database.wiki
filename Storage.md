@@ -1,5 +1,18 @@
 <h1>Storage</h1>
 
+<h2>Error-Correction</h2>
+
+<p>
+The CPU is calculating checksums of variable sized blocks in rows and columns.<br />
+It is possible to correct multiple errors in a series of bytes.
+</p>
+
+> [!NOTE]
+> Hardware error-correction is working with 512 bytes and has to be turned off.
+
+<img src="https://github.com/user-attachments/assets/a1fc95cd-208a-455d-b256-47e5992f0c91" width="300" /><br />
+<br />
+
 <h2>Reliable Volume</h2>
 
 <p>
@@ -28,7 +41,7 @@ When You change the partition size of the application, user-data is still valid.
 ```cpp
 auto volume=ReversedVolume<SpiFlash>::Create(spi_host);
 ```
-<img src="https://github.com/user-attachments/assets/a94bf133-d612-411b-941f-17692acfb1cd" width=400 /><br />
+<img src="https://github.com/user-attachments/assets/a94bf133-d612-411b-941f-17692acfb1cd" width="400" /><br />
 <br />
 
 <h2>Embedded Volume</h2>
