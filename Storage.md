@@ -10,7 +10,7 @@ The CPU can calculate checksums of variable sized blocks on demand.<br />
 > [!NOTE]
 > It is possible to correct multiple errors in a series of bytes.
 
-<img src="https://github.com/user-attachments/assets/a1fc95cd-208a-455d-b256-47e5992f0c91" width="300" /><br />
+<img src="https://github.com/user-attachments/assets/a1fc95cd-208a-455d-b256-47e5992f0c91" width="200" /><br />
 <br />
 
 <h2>Reversed Volume</h2>
