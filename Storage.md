@@ -25,17 +25,3 @@ auto volume=ReversedVolume<SpiFlash>::Create(spi_host);
 ```
 <img src="https://github.com/user-attachments/assets/a94bf133-d612-411b-941f-17692acfb1cd" width="400" /><br />
 <br />
-
-<h2>Embedded Volume</h2>
-
-<p>
-The embedded volume is a combination of reversed and reliable.
-</p>
-
-```cpp
-auto volume=EmbeddedVolume<SpiFlash>::Create(FileCreateMode::OpenAlways, 64, spi_host);
-```
-
-
-<br />
-
