@@ -19,8 +19,11 @@ The structure is basically the same like the <a href="https://github.com/svenbie
 <h2>Creation</h2>
 
 <p>
-To create a database You need to implement a <b>Storage::Volume</b>.
+To create a database You have to implement a <b>Storage::Volume</b>.
 </p>
+
+> [!NOTE]
+> You can activate <a href="https://github.com/svenbieg/Database/wiki/Storage#reversed-volume">reversal</a> on it when needed.
 
 ```cpp
 class Volume: public Object
@@ -35,9 +38,7 @@ public:
 	virtual VOID Write(UINT Block, WORD Page, WORD Position, VOID const* Buffer, WORD Size)=0;
 };
 ```
-<p>
-You can activate <a href="https://github.com/svenbieg/Database/wiki/Storage#reversed-volume">reversal</a> on it when needed.
-</p>
+
 <br />
 
 <h2>Header</h2>
