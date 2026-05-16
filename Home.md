@@ -43,10 +43,10 @@ public:
 <h2>Header</h2>
 
 <p>
-The header is a node itself, stored twice in the first two blocks.
+The header is a node itself, stored twice for integrity.
 </p>
 
-<img src="https://github.com/user-attachments/assets/6c8c7a22-2872-47f4-9ab7-6250efa48950" width="400" /><br />
+<img src="https://github.com/user-attachments/assets/97eafa2a-4048-49ac-84ca-ea042db8f0fd" width="300" /><br />
 
 > [!NOTE]
 > It is the only data-structure stored twice, the database is protected with updates.
