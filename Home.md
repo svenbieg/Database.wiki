@@ -29,12 +29,11 @@ To create a database You have to implement a <b>Storage::Volume</b>.
 class Volume: public Object
 {
 public:
-	// Common
 	virtual VOID Erase(UINT Block)=0;
 	virtual UINT GetBlockSize()=0;
 	virtual WORD GetPageSize(WORD* Spare=nullptr)=0;
 	virtual UINT64 GetSize()=0;
-	virtual VOID ReadPage(UINT Block, WORD Id, Page* Page)=0;
+	virtual VOID Read(UINT Block, WORD Page, Storage::Page* Buffer)=0;
 	virtual VOID Write(UINT Block, WORD Page, WORD Position, VOID const* Buffer, WORD Size)=0;
 };
 ```
