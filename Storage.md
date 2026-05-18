@@ -4,6 +4,7 @@
 
 <p>
 Hardware error-correction is working with 512 bytes and turned off.<br />
+Skip-bits change in place, making sector-correction impossible.<br />
 The CPU can calculate checksums of variable sized blocks on demand.<br />
 </p>
 
