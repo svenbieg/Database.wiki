@@ -19,7 +19,7 @@ The structure is basically the same like the <a href="https://github.com/svenbie
 <h2>Header</h2>
 
 <p>
-The header is a node itself, stored twice for integrity.
+The header is a node, stored twice for integrity.
 </p>
 
 <img src="https://github.com/user-attachments/assets/97eafa2a-4048-49ac-84ca-ea042db8f0fd" width="300" /><br />
