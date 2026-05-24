@@ -22,10 +22,10 @@ The structure is basically the same like the <a href="https://github.com/svenbie
 The header is a node, stored twice for integrity.
 </p>
 
-<img src="https://github.com/user-attachments/assets/97eafa2a-4048-49ac-84ca-ea042db8f0fd" width="300" /><br />
+<img src="https://github.com/user-attachments/assets/5f4b3cea-dafb-4149-8187-c923b2a3d98e" width="300" /><br />
 
 > [!NOTE]
-> It is the only data-structure stored twice, the database is protected with updates.
+> It is the only data-structure stored twice, the database is protected with backups.
 <br />
 
 <h2>Roadmap</h2>
