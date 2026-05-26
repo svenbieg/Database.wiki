@@ -22,7 +22,7 @@ Entries are divided into chunks which can be
 <a href="https://github.com/svenbieg/Database/wiki/Storage#Error-Correction">error-corrected</a> on demand.<br />
 The original entry is stored in the beginning, followed by updates.
 </p>
-<img src="https://github.com/user-attachments/assets/acfb51b7-d76d-49df-abcf-58e5f8816de7" width="800" /><br />
+<img src="https://github.com/user-attachments/assets/384465cd-a263-436e-941f-14bbe9c8a5f4" width="800" /><br />
 <br />
 
 <h2>Error-Correction</h2>
