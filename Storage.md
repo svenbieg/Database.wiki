@@ -22,7 +22,7 @@ Entries are divided into chunks which can be
 <a href="https://github.com/svenbieg/Database/wiki/Storage#Error-Correction">error-corrected</a> on demand.<br />
 The original entry is stored in the beginning, followed by updates.
 </p>
-<img src="https://github.com/user-attachments/assets/ff87656f-e63e-4d35-a9d4-d1ec30f9616b" width="800" /><br />
+<img src="https://github.com/user-attachments/assets/ff87656f-e63e-4d35-a9d4-d1ec30f9616b" width="700" /><br />
 <br />
 
 <h2>Error-Correction</h2>
@@ -45,7 +45,7 @@ A page is the smallest readable unit in flash-memory.<br />
 Usually there is a spare-area for additional meta-data.
 </p>
 
-<img src="https://github.com/user-attachments/assets/70d8ef25-ecc9-4feb-8731-a2eecc803f0f" width="800" /><br />
+<img src="https://github.com/user-attachments/assets/70d8ef25-ecc9-4feb-8731-a2eecc803f0f" width="700" /><br />
 <p>
 The database stores <a href="https://github.com/svenbieg/Database/wiki/Storage#Skip-Bits">skip-bits</a> as meta-data if possible. 
 </p>
