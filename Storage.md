@@ -42,11 +42,10 @@ The CPU can calculate checksums of variable sized chunks on demand.<br />
 
 <p>
 A page is the smallest readable unit in flash-memory.<br />
-Usually there is a spare-area for additional meta-data and
-<a href="https://github.com/svenbieg/Database/wiki/Storage#Error-Correction">error-correction</a>.
+Usually there is a spare-area for additional meta-data.
 </p>
 
-<img src="https://github.com/user-attachments/assets/393d4f91-b1c8-4e4d-b520-e43dcadc0881" width="800" /><br />
+<img src="https://github.com/user-attachments/assets/70d8ef25-ecc9-4feb-8731-a2eecc803f0f" width="800" /><br />
 <p>
 The database stores <a href="https://github.com/svenbieg/Database/wiki/Storage#Skip-Bits">skip-bits</a> as meta-data if possible. 
 </p>
