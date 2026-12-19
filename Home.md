@@ -30,9 +30,9 @@ The header is a node, stored twice for integrity.
 
 <h2>Roadmap</h2>
 
-* Block-based Cluster-implementation
-* Allocation and deallocation in constant low time
 * Implementing a nestable node
+* Node-based Cluster-implementation
+* Allocation and deallocation in constant low time
 * Directory and file emulation
 
 <br />
